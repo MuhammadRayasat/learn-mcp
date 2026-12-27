@@ -1,0 +1,75 @@
+[
+	{
+		"orgId": "demo-org",
+		"question": "Can I give an introductory discount to a new customer on their first order?",
+		"expectedDocument": "discount-policy",
+		"expectedLine": 1
+	},
+	{
+		"orgId": "demo-org",
+		"question": "What bulk volume discount do orders above 50,000 PKR qualify for?",
+		"expectedDocument": "discount-policy",
+		"expectedLine": 2
+	},
+	{
+		"orgId": "demo-org",
+		"question": "Are seasonal clearance items final sale or eligible for another discount?",
+		"expectedDocument": "discount-policy",
+		"expectedLine": 3
+	},
+	{
+		"orgId": "demo-org",
+		"question": "Can unopened dry goods be returned within 14 days of delivery?",
+		"expectedDocument": "returns-policy",
+		"expectedLine": 1
+	},
+	{
+		"orgId": "demo-org",
+		"question": "When do wholesale accounts qualify for Net 15 credit payment terms?",
+		"expectedDocument": "credit-policy",
+		"expectedLine": 1
+	},
+	{
+		"orgId": "demo-org",
+		"question": "What is our company dress code for warehouse forklift drivers?",
+		"expectedDocument": "abstain",
+		"expectedLine": null
+	},
+	{
+		"orgId": "karachi-retail",
+		"question": "What welcome discount can a new customer get on their first order?",
+		"expectedDocument": "discount-policy",
+		"expectedLine": 1
+	},
+	{
+		"orgId": "karachi-retail",
+		"question": "Do repeat enterprise buyers get a loyalty discount on monthly restocks?",
+		"expectedDocument": "discount-policy",
+		"expectedLine": 2
+	},
+	{
+		"orgId": "karachi-retail",
+		"question": "Are unopened packages eligible for a full refund within 30 days?",
+		"expectedDocument": "returns-policy",
+		"expectedLine": 1
+	},
+	{
+		"orgId": "karachi-retail",
+		"question": "Can opened cold-chain items be returned if temperature logs show spoilage?",
+		"expectedDocument": "returns-policy",
+		"expectedLine": 2
+	},
+	{
+		"orgId": "karachi-retail",
+		"question": "What Net 30 credit limit do verified retail partners qualify for?",
+		"expectedDocument": "credit-policy",
+		"expectedLine": 1
+	},
+	{
+		"orgId": "karachi-retail",
+		"question": "How do I book paid annual leave for next month?",
+		"expectedDocument": "abstain",
+		"expectedLine": null
+	}
+]
+
